@@ -1,5 +1,5 @@
 'use strict'
-const VER='2450fc1155fa0af8'
+const VER='fcfec204837c1522'
 const PREFIX='quantgreen-reader-'
 const CACHE=PREFIX+VER
 const BASE=new URL('./',self.location.href)
