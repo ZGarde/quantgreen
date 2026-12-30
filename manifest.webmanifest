@@ -1,0 +1,24 @@
+{
+  "name": "量化绿皮书 · 逐题精讲",
+  "short_name": "量化绿皮书",
+  "description": "从抽纸条认识条件概率。285 讲、1,970 步推导，配有准备题、互动演示、逐行验算和自测。",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "lang": "zh-CN",
+  "background_color": "#fffefa",
+  "theme_color": "#fffefa",
+  "icons": [
+    {
+      "src": "icon.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
